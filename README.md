@@ -68,7 +68,6 @@ I'm also the **co-founder & Project Manager of [HydStack](https://github.com/Jaw
 ## 📊 GitHub Stats
 
 ![Jawad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jawad-larik&theme=dark&hide_border=false)
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Jawad-larik&theme=dark&hide_border=false)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jawad-larik&theme=dark&hide_border=false&layout=compact)
 
 ---
